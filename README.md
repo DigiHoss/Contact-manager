@@ -1,11 +1,16 @@
 # struct-control-manager
 
-A simple contact manager CLI demonstrating use of structs and basic CRUD in Rust.
 
-Summary
+A simple contact manager CLI demonstrating use of structs, file persistence, and basic CRUD in Rust.
 
-- Provides an in-memory contact manager with Add, View, Search, Delete operations.
-- Stores contacts in a `Vec<Contact>` and demonstrates simple iteration and filtering.
+## Features
+
+- Add, view, search, and delete contacts via a menu-driven CLI.
+- Each contact has a unique `id`, `name`, `phone`, and `email`.
+- Contacts are persisted in a plain text file (`contacts.txt`) for data retention between runs.
+- Search contacts by name or email.
+- Delete contacts by their unique id.
+- All operations use basic file I/O (no external crates required).
 
 Build
 
@@ -19,12 +24,15 @@ Run
 cargo run --release
 ```
 
-Notes / Next steps
 
-- Add persistence (e.g., save contacts to a JSON file using `serde`).
+## Notes / Next steps
+
+- Consider switching to JSON storage (e.g., using `serde`) for more robust data handling.
 - Add unit tests for the CRUD operations.
 - Improve the UI and use `clap` for a more flexible CLI.
 
-License
+---
+
+## License
 
 MIT — see LICENSE file.
